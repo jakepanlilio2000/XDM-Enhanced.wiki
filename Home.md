@@ -77,3 +77,4 @@ XDM Enhanced is an independent fork of [Xtreme Download Manager (XDM)](https://g
 - **Authoritative Technical Specs:** [docs/ Specifications Directory](https://github.com/jakepanlilio2000/XDM-Enhanced/tree/master/docs)
 - **Reference Samples in Repo:** [sample-plugins/](https://github.com/jakepanlilio2000/XDM-Enhanced/tree/master/sample-plugins) and [sample-skins/](https://github.com/jakepanlilio2000/XDM-Enhanced/tree/master/sample-skins)
 - **Issue Tracker & Discussions:** [GitHub Issues](https://github.com/jakepanlilio2000/XDM-Enhanced/issues)
+
